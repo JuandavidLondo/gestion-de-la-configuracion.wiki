@@ -9,10 +9,10 @@ Este tipo de juegos poseen varias características tales como:
 1. Calcifican tu puntuación con estrellas u otros méritos al finalizar el nivel.
 ## Modos de juego
 1. **Por puntuación:** Donde el principal objetivo es conseguir la mayor cantidad de puntos de que se acaben los movimientos.
-1. **Destruir obstaculos:** Donde el principal objetivo es destruir cierta cantidad de obstaculos realizando combinaciones adyacentes a estos obstaculos.
+1. **Destruir obstáculos:** Donde el principal objetivo es destruir cierta cantidad de obstaculos realizando combinaciones adyacentes a estos obstaculos.
 1. **Liberar objetos:** Donde el principal objetivo es transportar ciertas fichas de la parte superior de la cuadricula a la parte inferior.
 
-# Principales juegos de este estilo:
+## Principales juegos de este estilo:
 1. Candy Crush Saga!
 1. Juice Jam
 1. Microsoft Jewel
